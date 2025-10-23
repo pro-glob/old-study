@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملخص دراسة الأنبياء</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* تخصيص إضافي للنصوص */
+        .font-serif-custom {
+            font-family: 'Times New Roman', Times, serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+    <script>
+        // الScript الخاص بالوضع الداكن
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+
+        function toggleTheme() {
+            if (localStorage.theme === 'dark') {
+                localStorage.theme = 'light';
+                document.documentElement.classList.remove('dark');
+            } else {
+                localStorage.theme = 'dark';
+                document.documentElement.classList.add('dark');
+            }
+        }
+    </script>
+
+    <!-- الهيدر وقائمة الوصول السريع -->
+    <header class="bg-white dark:bg-gray-800 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <h1 class="text-xl md:text-2xl font-bold text-blue-600 dark:text-blue-400">ملخص دراسة الأنبياء وصفحات الحكمة</h1>
+                <button onclick="toggleTheme()" class="mt-2 md:mt-0 px-3 py-1 rounded-full text-sm bg-gray-200 dark:bg-gray-700">
+                    ☀️ / 🌙
+                </button>
+            </div>
+            
+            <!-- قائمة الوصول السريع -->
+            <nav class="mt-3">
+                <ul class="flex flex-col md:flex-row md:flex-wrap md:justify-center text-sm font-medium text-center text-gray-500 dark:text-gray-400">
+                    <li class="mx-1 mb-1 md:mb-0"><a href="#notes" class="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-blue-100 dark:hover:bg-gray-600">ملاحظات عامة</a></li>
+                    <li class="mx-1 mb-1 md:mb-0"><a href="#majors" class="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-blue-100 dark:hover:bg-gray-600">الأنبياء الكبار</a></li>
+                    <li class="mx-1 mb-1 md:mb-0"><a href="#minors-table" class="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-blue-100 dark:hover:bg-gray-600">جدول الصغار</a></li>
+                    <li class="mx-1 mb-1 md:mb-0"><a href="#extra-summary" class="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-blue-100 dark:hover:bg-gray-600">ملخصات تفصيلية</a></li>
+                    <li class="mx-1 mb-1 md:mb-0"><a href="#comprehensive-comparison" class="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-blue-100 dark:hover:bg-gray-600">المقارنة الشاملة</a></li>
+                    <li class="mx-1 mb-1 md:mb-0"><a href="#timeline" class="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded-lg hover:bg-blue-100 dark:hover:bg-gray-600">التسلسل الزمني</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- ملاحظات عامة -->
+        <section id="notes" class="mb-12">
+            <div class="bg-yellow-100 dark:bg-yellow-900 border-r-4 border-yellow-500 text-yellow-800 dark:text-yellow-200 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold mb-3">💡 ملاحظات عامة للمذاكرة</h3>
+                <ul class="list-disc list-inside space-y-2">
+                    <li><span class="font-bold">أقدم سفر في الكتاب المقدس:</span> سفر أيوب.</li>
+                    <li><span class="font-bold">أصغر سفر في العهد القديم:</span> سفر عوبديا (إصحاح واحد).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- أولاً: الأنبياء الكبار -->
+        <section id="majors" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-blue-600 dark:text-blue-400 mb-8">🕎 أولاً: الأنبياء الكبار</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- بطاقة إشعياء -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-red-600 dark:text-red-400 mb-4">1. إشعياء (أمير الأنبياء)</h3>
+                    <p class="mb-2"><strong>معنى الاسم:</strong> خلاص الرب.</p>
+                    <p class="mb-2"><strong>اللقب:</strong> يُدعى سفره "الإنجيل الخامس" لكثرة نبواته عن المسيح.</p>
+                    <p class="mb-2"><strong>الآية المحورية:</strong> "هُوَذَا الْعَذْرَاءُ تَحْبَلُ وَتَلِدُ ابْنًا وَتَدْعُو اسْمَهُ عِمَّانُوئِيلَ." (إش 7:14)</p>
+                    <strong class="block mt-4 mb-2">النبوات الرئيسية:</strong>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>ميلاد المسيح (إص 7، 9)</li>
+                        <li>سقوط إبليس (إص 14)</li>
+                        <li>الهروب لمصر (إص 19)</li>
+                        <li>صوت صارخ (المعمدان) (إص 40)</li>
+                        <li>عبد الرب المتألم (الصليب) (إص 50، 53)</li>
+                        <li>الكنيسة والروح القدس (إص 55)</li>
+                        <li>تنبأ عن مجيء كورش وتحرير الشعب.</li>
+                    </ul>
+                    <strong class="block mt-4 mb-2">ملاحظات:</strong>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>عاصر عاموس وهوشع وميخا.</li>
+                        <li>مات منشوراً على يد منسي الملك.</li>
+                        <li>أولاده: شآريشوب (البقية ستأتي)، ومهير شلال حاش بز (يُعجل للغنيمة والنهب).</li>
+                        <li>هناك 100 اقتباس من سفره في العهد الجديد.</li>
+                    </ul>
+                </div>
+                <!-- بطاقة إرميا -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-4">2. إرميا (النبي الباكي)</h3>
+                    <p class="mb-2"><strong>الآية المحورية:</strong> "قَبْلَمَا صَوَّرْتُكَ فِي الْبَطْنِ عَرَفْتُكَ، وَقَبْلَمَا خَرَجْتَ مِنَ الرَّحِمِ قَدَّسْتُكَ." (إرميا 1:5)</p>
+                    <strong class="block mt-4 mb-2">النبوات الرئيسية:</strong>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>دينونة يهوذا والسبي البابلي.</li>
+                        <li>العهد الجديد الذي يكتبه الله في القلوب (إرميا 31:31–34).</li>
+                        <li>سقوط أورشليم بسبب العصيان.</li>
+                    </ul>
+                </div>
+                <!-- بطاقة مراثي إرميا -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-gray-700 dark:text-gray-300 mb-4">3. مراثي إرميا</h3>
+                    <p class="mb-2"><strong>الآية المحورية:</strong> "مَرَاحِمُ الرَّبِّ أَنَّهَا لا تَزُولُ، لأَنَّ رَحْمَتَهُ لا تَنْقَطِعُ." (مراثي 3:22)</p>
+                    <strong class="block mt-4 mb-2">الفكرة الرئيسية:</strong>
+                    <p class="text-sm">حزن على دمار أورشليم، ودعوة للرجوع إلى الله.</p>
+                </div>
+                <!-- بطاقة حزقيال -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-purple-600 dark:text-purple-400 mb-4">4. حزقيال</h3>
+                    <p class="mb-2"><strong>الآية المحورية:</strong> "وَأُعْطِيكُمْ قَلْبًا جَدِيدًا، وَأَجْعَلُ رُوحًا جَدِيدَةً فِي دَاخِلِكُمْ." (حزقيال 36:26)</p>
+                    <strong class="block mt-4 mb-2">النبوات الرئيسية:</strong>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>مجد الله يغادر الهيكل ثم يعود.</li>
+                        <li>وادي العظام اليابسة (إحياء الأمة).</li>
+                        <li>الملكوت الألفي والهيكل الجديد (ص 40–48).</li>
+                    </ul>
+                </div>
+                <!-- بطاقة دانيال -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-yellow-600 dark:text-yellow-400 mb-4">5. دانيال</h3>
+                    <p class="mb-2"><strong>الآية المحورية:</strong> "أَمَّا الَّذِينَ يَعْرِفُونَ إِلهَهُمْ فَيَقْوَوْنَ وَيَعْمَلُونَ." (دانيال 11:32)</p>
+                    <strong class="block mt-4 mb-2">النبوات الرئيسية:</strong>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>أحلام الممالك الأربع (بابل، مادي وفارس، اليونان، روما).</li>
+                        <li>ابن الإنسان الآتي على سحاب السماء (دانيال 7:13).</li>
+                        <li>سبعون أسبوعًا لتتميم الفداء (دانيال 9:24–27).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ثانياً: الأنبياء الصغار (جدول ملخص) -->
+        <section id="minors-table" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-blue-600 dark:text-blue-400 mb-8">📜 ثانيًا: الأنبياء الصغار (جدول ملخص)</h2>
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
+                    <thead class="bg-gray-50 dark:bg-gray-700">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">النبي</th>
+                            <th scope="col" class="px-6 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">الآية المحورية</th>
+                            <th scope="col" class="px-6 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">النبوات الرئيسية</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200 dark:divide-gray-700">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">هوشع</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"إِنِّي أُشْفِي ارْتِدَادَهُمْ، أُحِبُّهُمْ فَضْلاً." (14:4)</td>
+                            <td class="px-6 py-4">محبة الله رغم خيانة شعبه؛ دعوة للتوبة.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">يوئيل</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"أَسْكُبُ رُوحِي عَلَى كُلِّ بَشَرٍ." (2:28)</td>
+                            <td class="px-6 py-4">حلول الروح القدس؛ يوم الرب العظيم.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">عاموس</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"لِيَجْرِ الْحَقُّ كَالْمِيَاهِ، وَالْبِرُّ كَنَهْرٍ دَائِمٍ." (5:24)</td>
+                            <td class="px-6 py-4">الدينونة على الظلم الاجتماعي؛ رجوع إسرائيل.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">عوبديا</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"وَيَكُونُ الْمُلْكُ لِلرَّبِّ." (21)</td>
+                            <td class="px-6 py-4">دينونة أدوم وملكوت الرب النهائي.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">يونان</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"قُمْ، اذْهَبْ إِلَى نِينَوَى الْمَدِينَةِ الْعَظِيمَةِ." (1:2)</td>
+                            <td class="px-6 py-4">رحمة الله على الأمم؛ التوبة تنقذ من الدينونة.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">ميخا</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"قَدْ أَخْبَرَكَ أَيُّهَا الإِنْسَانُ مَا هُوَ صَالِحٌ." (6:8)</td>
+                            <td class="px-6 py-4">ميلاد المسيح في بيت لحم (5:2)؛ العدل والرحمة.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">ناحوم</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"الرَّبُّ صَالِحٌ. حِصْنٌ فِي يَوْمِ الضِّيقِ." (1:7)</td>
+                            <td class="px-6 py-4">سقوط نينوى؛ عدل الله في القضاء.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">حبقوق (النبي الشاكي)</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"أَمَّا الْبَارُّ فَبِإِيمَانِهِ يَحْيَا." (2:4)</td>
+                            <td class="px-6 py-4">الإيمان وسط الظلم؛ ثقة في الله رغم الظروف.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">صفنيا</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"فِي ذَلِكَ الْيَوْمِ يُقَالُ لِأُورُشَلِيمَ: لا تَخَافِي." (3:16)</td>
+                            <td class="px-6 py-4">يوم الرب؛ تطهير الأمم؛ رجوع البقية.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">حجي</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"لِي الأَفْضَةُ وَلِي الذَّهَبُ." (2:8)</td>
+                            <td class="px-6 py-4">تشجيع لبناء الهيكل؛ مجد الهيكل الأخير.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">زكريا</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"لَيْسَ بِالْقُدْرَةِ وَلا بِالْقُوَّةِ بَلْ بِرُوحِي." (4:6)</td>
+                            <td class="px-6 py-4">نبوات عن المسيح الآتي كملك وراعي.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">ملاخي (ملاكي)</td>
+                            <td class="px-6 py-4 whitespace-nowrap">"هأَنَذَا أُرْسِلُ إِلَيْكُمْ إِيلِيَّا النَّبِيَّ." (4:5)</td>
+                            <td class="px-6 py-4">قدوم الرسول السابق للمسيح؛ دعوة للتوبة.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ثالثًا: ملخصات ومفاتيح تذكر إضافية -->
+        <section id="extra-summary" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-blue-600 dark:text-blue-400 mb-8">💡 ثالثًا: ملخصات ومفاتيح تذكر إضافية</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <!-- مفاتيح الممالك -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-green-600 dark:text-green-400 mb-4">مفاتيح الممالك</h3>
+                    <strong class="block text-blue-500 dark:text-blue-300">المملكة الشمالية (إسرائيل):</strong>
+                    <ul class="list-disc list-inside space-y-1 mb-3">
+                        <li>مفتاح التذكر: حرف <span class="font-bold text-lg text-red-500">ش</span> (شمال، أشرار، آشور، الشامرة).</li>
+                        <li>19 ملك، كلهم أشرار.</li>
+                        <li>أشهر الملوك: يربعام، عمري، زمري، آخاب.</li>
+                        <li>العاصمة: السامرة (أو "الشامرة" للتذكرة).</li>
+                        <li>النهاية: السبي الآشوري.</li>
+                    </ul>
+                    <strong class="block text-yellow-500 dark:text-yellow-300">المملكة الجنوبية (يهوذا):</strong>
+                    <ul class="list-disc list-inside space-y-1">
+                        <li>19 ملك، بعضهم أشرار وبعضهم صالحون.</li>
+                        <li>أشهر الملوك: رحبعام، يهوشافط، منسي، حزقيا.</li>
+                        <li>العاصمة: أورشليم.</li>
+                        <li>النهاية: السبي البابلي.</li>
+                    </ul>
+                </div>
+
+                <!-- مفاتيح أسماء الأنبياء -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-green-600 dark:text-green-400 mb-4">مفاتيح معاني الأسماء</h3>
+                    <ul class="list-disc list-inside space-y-1">
+                        <li><span class="font-bold">ح</span>بقوق: <span class="text-teal-500">عناق (ق)</span></li>
+                        <li><span class="font-bold">ز</span>كريا: <span class="text-purple-500">الرب يذكر (ز)</span></li>
+                        <li><span class="font-bold">ملا</span>خي: <span class="text-yellow-500">ملاكي (ملا)</span></li>
+                        <li><span class="font-bold">د</span>انيال: <span class="text-blue-500">الله ديان (د)</span></li>
+                        <li>حج<span class="font-bold">ي</span>: <span class="text-green-500">عيدي (ي)</span></li>
+                        <li><span class="font-bold">ع</span>وبديا: <span class="text-red-500">عبد الرب (ع)</span></li>
+                        <li>نا<span class="font-bold">ح</span>وم: <span class="text-gray-500">راحة وتعزية (ح)</span></li>
+                        <li><strong class="text-green-700 dark:text-green-300">حزم</strong>: أنبياء الرجاء (حجي، زكريا، ملاخي).</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي عاموس === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-700 dark:text-gray-300 mb-4">+++ عاموس (نبي العدالة)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong class="text-lg text-red-500">ع (مفتاح التذكر):</strong></li>
+                        <li><strong class="text-blue-500">ع</strong>اموس من تقو<strong class="text-blue-500">ع</strong>.</li>
+                        <li>تنبأ عن <strong class="text-blue-500">ع</strong>دالة اجتما<strong class="text-blue-500">ع</strong>ية.</li>
+                        <li><strong class="text-blue-500">ع</strong>اصر <strong class="text-blue-500">ع</strong>زيا ويرب<strong class="text-blue-500">ع</strong>ام الثاني.</li>
+                        <li>الكاهن أمصيا قال له: "كل <strong class="text-blue-500">ع</strong>يش في يهوذا".</li>
+                        <li>"با<strong class="text-blue-500">ع</strong>وا البار بالفضة... لأجل ن<strong class="text-blue-500">ع</strong>لين".</li>
+                        <li>"<strong class="text-blue-500">ع</strong> (أ) غيم الشمس في الظهر".</li>
+                        <li>"كيف يقوم ي<strong class="text-blue-500">ع</strong>قوب وهو صغير".</li>
+                        <li>سفره: 3 <strong class="text-blue-500">ع</strong>ظات، 8 نبوات، 5 رؤى.</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي هوشع === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-red-600 dark:text-red-400 mb-4">+++ هوشع (نبي الحب الإلهي)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong class="text-lg text-red-500">هـ (مفتاح التذكر):</strong></li>
+                        <li>"<strong class="text-blue-500">هـ</strong>لك شعبي لعدم المعرفة".</li>
+                        <li>"أين غلبتك يا <strong class="text-blue-500">هـ</strong>اوية؟".</li>
+                        <li>"عجول شفا<strong class="text-blue-500">هـ</strong>نا".</li>
+                        <li>"جا<strong class="text-blue-500">هـ</strong>د مع الملاك... بكي واسترحم<strong class="text-blue-500">هـ</strong>".</li>
+                        <li><strong>القضية:</strong> الحب الإلهي، تزوج من "جومر" الزانية.</li>
+                        <li><strong>أولاده:</strong> يزرعيل (الله يزرع)، لورحمة (لا رحمة)، لوعمي (لستم شعبي).</li>
+                        <li><strong>آيات أخرى:</strong> "من مصر دعوت ابني"، "أحبهم فضلاً"، "بربط المحبة"، "أريد رحمة لا ذبيحة"، "أخطبك لنفسي".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي باروخ === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-500 dark:text-gray-400 mb-4">+++ باروخ (النبي الصديق)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> مبارك.</li>
+                        <li>صديق إرميا وكاتبه، نبي السبي.</li>
+                        <li>صلى لنبوخذ نصر ليطيل الله عمره.</li>
+                        <li>"هذا هو إلهنا... <strong class="text-yellow-400">ترائى على الأرض وتردد بين البشر</strong>" (نبوة عن التجسد).</li>
+                        <li>"عهداً أبدياً أكون لهم إلهاً ويكونون لي شعباً".</li>
+                        <li>"لماذا يا إسرائيل... إنك قد <strong class="text-red-400">تركت ينبوع الحكمة</strong>".</li>
+                        <li>"من صعد إلى السماء فتناولها (الحكمة)...؟".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي حجي === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-green-600 dark:text-green-400 mb-4">+++ حجي (نبي البناء)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> عيدي أو المفعم بالبهجة.</li>
+                        <li><strong>الغاية:</strong> العمل والبناء يجلب البركة (تنبأ بعد الفوج الأول).</li>
+                        <li>إصحاحان (4 نبوات: ضد الكسل، ضد اليأس، قضية النجس، إني أزلزل السماوات).</li>
+                        <li>"<strong class="text-yellow-400">اجعلوا قلبكم على طرقكم</strong>".</li>
+                        <li>"الأخذ أجرة في <strong class="text-red-400">كيس مثقوب</strong>".</li>
+                        <li>"لي الفضة ولي الذهب".</li>
+                        <li>"اصعدوا إلى الجبل وآتوا بخشب وابنوا البيت".</li>
+                        <li>"أنا معكم يقول الرب". (نبه الرب روح...).</li>
+                        <li>"<strong class="text-yellow-400">مجد هذا البيت الأخير يكون أعظم من مجد الأول</strong>".</li>
+                        <li>"أجعلك كخاتم لأني قد اخترتك".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي زكريا === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-purple-700 dark:text-purple-400 mb-4">+++ زكريا (نبي الرجاء والرؤى)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> الرب يذكر. (من عائلة كهنوتية).</li>
+                        <li>الرائي بعد حزقيال، والثاني في النبوات عن المسيح بعد إشعياء.</li>
+                        <li>14 إصحاح (9 رؤى، أسئلة عن الصوم، نبوات عن المسيح).</li>
+                        <li>يبدأ بـ "ارجعوا إليّ... أرجع إليكم".</li>
+                        <li>"<strong class="text-yellow-400">لا بالقدرة ولا بالقوة بل بروحي</strong>".</li>
+                        <li>"من ازدري بيوم الأمور الصغيرة؟".</li>
+                        <li>"من يمسكم يمس <strong class="text-red-400">حدقة عينه</strong>".</li>
+                        <li>"قد أذهبت عنك إثمك وألبستك ثياباً مزخرفة".</li>
+                        <li><strong class="text-yellow-400">نبوات المسيح:</strong> "ملكك يأتي راكباً..."، "ثلاثين من الفضة... ألقها إلى الفخاري"، "ما هذه الجروح في يدك؟"، "ينظرون إليّ الذي طعنوه"، "بدم عهدك أطلقت أسراك من الجب...".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي ملاخي === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-yellow-700 dark:text-yellow-500 mb-4">+++ ملاخي (نبي الحوار)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> ملاكي أو رسولي. (نبي الحوار هو وحبقوق).</li>
+                        <li>آخر أنبياء العهد القديم. 4 إصحاحات (13 سؤال).</li>
+                        <li>يبدأ بـ "أحببتكم قال الرب".</li>
+                        <li>"إن كنت أنا أباً فأين كرامتي؟ وإن كنت سيداً فأين هيبتي؟".</li>
+                        <li>"تقربون خبزاً نجساً... قلتم ما هذه المشقة".</li>
+                        <li>"امرأة شبابك التي أنت غدرت بها".</li>
+                        <li>"ارجعوا إليّ أرجع إليكم... <strong class="text-yellow-400">هاتوا جميع العشور وجربوني</strong>".</li>
+                        <li>"هأنذا أرسل <strong class="text-blue-400">ملاكي</strong>" (يوحنا المعمدان).</li>
+                        <li>"تشرق <strong class="text-yellow-400">شمس البر</strong> والشفاء في أجنحتها" (المسيح).</li>
+                        <li>"يأتي اليوم المتقد <strong class="text-red-500">كالتنور</strong>" (المجيء الثاني).</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي يوئيل === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-orange-600 dark:text-orange-400 mb-4">+++ يوئيل (نبي العنصرة)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> يهوه هو الله. (ابن فثوئيل: فتح الله).</li>
+                        <li>سفر "يوم الرب" وسفر "التوبة والرجوع". (لم يؤرخ).</li>
+                        <li>يصف ضربة الجراد (رمز للخطية: قمص/فكرة، زحاف/شهوة، غوغاء/عادة، طيار/إعلان).</li>
+                        <li>"الكرمة (التناول) - التينة (الكنيسة)".</li>
+                        <li>"قدسوا صوماً... <strong class="text-yellow-400">مزقوا قلوبكم لا ثيابكم</strong>".</li>
+                        <li>"أعوض لكم عن السنين التي أكلها الجراد".</li>
+                        <li>"<strong class="text-blue-400">أسكب روحي على كل بشر...</strong>" (نبوءة العنصرة).</li>
+                        <li>"تتحول الشمس إلى ظلمة والقمر إلى دم".</li>
+                        <li>"أجمع كل الأمم... إلى وادي يهوشافاط" (يهوه يقضي).</li>
+                        <li>"ومن بيت الرب يخرج ينبوع...".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي حبقوق === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-teal-600 dark:text-teal-400 mb-4">+++ حبقوق (النبي الشاكي)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> المحتضن أو المعانق. (نبي الحوار هو وملاخي).</li>
+                        <li>من سبط لاوي (أخذ طعام لدانيال في جب الأسود - دانيال 14).</li>
+                        <li>يتساءل ويشتكي (يونان يتذمر).</li>
+                        <li>"حتى متى يارب تدعو وأنت لا تسمع؟".</li>
+                        <li>الرد: "إني عامل عمل... لا تصدقون به".</li>
+                        <li>"على مرصدي أقف وعلى الحصن أنتصب".</li>
+                        <li>الآية المحورية: "<strong class="text-yellow-400">البار بإيمانه يحيا</strong>" (2:4).</li>
+                        <li>"ويل للباني مدينة بالدماء".</li>
+                        <li>"صلاة لحبقوق... على الشجوية".</li>
+                        <li>"<strong class="text-green-400">أبتهج بالرب وأفرح بإله خلاصي</strong>" (التحول من الشكوى للتسبيح).</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي صفنيا === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-cyan-600 dark:text-cyan-400 mb-4">+++ صفنيا (النبي الملكي)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> الله يستر. (من النسل الملوكي - من نسل حزقيا).</li>
+                        <li>في أيام يوشيا (وقت إرميا).</li>
+                        <li>محور السفر: "يوم الرب" (دينونة أورشليم / الدينونة الأخيرة).</li>
+                        <li><strong class="text-blue-400">نهاية نبوات نينوى:</strong> (يونان/توبة، ناحوم/قبل 100س، صفنيا/قبل 10س).</li>
+                        <li>"نزعاً أنزع الكل... الساجدين على السطوح... الحالفين بملكوم".</li>
+                        <li>"الرب قد أعد ذبيحة" (الصليب).</li>
+                        <li>"أعاقب... اللابسين لباساً غريباً" (البر الذاتي).</li>
+                        <li>"أعاقب الرجال... القائلين إن الرب لا يحسن ولا يسئ".</li>
+                        <li>"<strong class="text-red-500">قريب يوم الرب العظيم قريب وسريع جداً...</strong>".</li>
+                        <li>"اطلبوا البر اطلبوا التواضع (لعلكم تسترون)".</li>
+                        <li>"ليعبدوه بكتف واحدة".</li>
+                        <li>"ترنمي يا ابنة صهيون... أخلص الظالعة...".</li>
+                    </ul>
+                </div>
+                
+                <!-- === بطاقة النبي عوبديا === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-red-800 dark:text-red-500 mb-4">+++ عوبديا (نبي أدوم)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> عبد الرب أو عبد يهوه.</li>
+                        <li><strong class="text-yellow-400">أصغر سفر في العهد القديم</strong> (إصحاح واحد).</li>
+                        <li>تنبأ ضد أدوم (نسل عيسو)، رمز الشيطان أو الجسد.</li>
+                        <li><strong class="text-red-500">خطيتهم:</strong> الكبرياء (سكنوا الصخور) والشماتة في هلاك يهوذا.</li>
+                        <li>(إرميا اقتبس منه، وليس العكس).</li>
+                        <li>الآية المحورية: "<strong class="text-yellow-400">كما فعلت يفعل بك عملك يرتد على رأسك</strong>".</li>
+                        <li>"تكبر قلبك قد خدعك أيها الساكن في محاجئ الصخر".</li>
+                        <li>"إن كنت ترتفع كالنسر... فمن هناك أحدرك".</li>
+                        <li>"من أجل ظلمك لأخيك يعقوب... يجب ألا تنظر إلى يوم أخيك".</li>
+                        <li>"وأما جبل صهيون فتكون عليه نجاة...".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي يونان === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-blue-800 dark:text-blue-500 mb-4">+++ يونان (نبي الأمم)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> حمامة. (من جت حافر، ابن أرملة صرفة صيدا في التقليد).</li>
+                        <li><strong class="text-yellow-400">رمز للمسيح:</strong> 3 أيام في جوف الحوت.</li>
+                        <li>شديد التواضع (لم يدافع عن نفسه في السفر).</li>
+                        <li><strong>الغاية:</strong> الله هو إله الجميع (يهوداً وأمم).</li>
+                        <li>تنبأ لنينوى (عاصمة آشور) حوالي 760 ق.م.</li>
+                        <li><strong class="text-blue-400">4 إصحاحات:</strong> 1. الهروب لترشيش، 2. الصلاة في جوف الحوت، 3. توبة نينوى، 4. غضب يونان ودرس اليقطينة.</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي ناحوم === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-600 dark:text-gray-400 mb-4">+++ ناحوم (نبي التعزية)</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+                        <li><strong>معناه:</strong> راحة أو نياح أو تعزية.</li>
+                        <li><strong>المحور:</strong> الله ينتقم ممن آذوا شعبه ويعطيهم راحة (ضد نينوى).</li>
+                        <li>تنبأ بعد 100 سنة من توبة نينوى (أيام يونان) حوالي 660 ق.م.</li>
+                        <li>سقطت المدينة <strong class="text-blue-400">بطوفان</strong> كما تنبأ.</li>
+                        <li>"الرب بطئ الغضب وعظيم القدرة ولكنه <strong class="text-red-500">لا يبرئ</strong>".</li>
+                        <li>"<strong class="text-green-400">صالح هو الرب حصناً في يوم الضيق</strong>".</li>
+                        <li>"هوذا على الجبال قدما مبشر مناد بالسلام".</li>
+                        <li>"أبواب الأنهار انفتحت والقصر قد ذاب".</li>
+                        <li>"ويل لمدينة الدماء... من أجل زنى الزانية".</li>
+                        <li>"كل الذين يسمعون خبرك يصفقون عليك".</li>
+                    </ul>
+                </div>
+
+                <!-- === بطاقة النبي ميخا === -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-indigo-700 dark:text-indigo-400 mb-4">+++ ميخا (نبي الفقراء)</h3>
+                    <ul class="space-y-2 text-gray-700 dark:text-gray-300 font-serif-custom">
+                        <!-- تم إزالة الخط العريض من العناوين الفرعية بناءً على الطلب -->
+                        <li><span class="font-sans">معناه:</span> من مثل الله؟</li>
+                        <li><span class="font-sans">مفتاح التذكر:</span> حرف <span class="font-bold text-lg text-red-500">م</span> (ميخا، من موريش جت، ملآن قوة، نبوة عن ميلاد المسيح).</li>
+                        <li><span class="font-sans">غاية السفر:</span> من مثلك يارب غافر الخطايا (7: 18).</li>
+                        <li><span class="font-sans">نبي الفقراء والغلابة والمظلومين</span> - وقف ضد الكهنة والقادة.</li>
+                        <li><span class="font-sans">قوته:</span> "لكنني انا ملآن قوه روح الرب وحقا وبأسا".</li>
+                        <li><span class="font-sans">فترته:</span> عاصر إشعياء وهوشع (أيام آحاز ويوثام وحزقيا).</li>
+                        <li><span class="font-sans">تنبأ لـ:</span> المملكتين الشمالية والجنوبية. (رأى سقوط 46 مدينة).</li>
+                        <li><span class="font-sans">نبوات المسيح:</span> "<strong class="text-yellow-400">أما أنت يا بيت لحم... منك يخرج... مخارجه منذ أيام الأزل</strong>" (5: 2)، ولطمه على خده.</li>
+                        <li><span class="font-sans">آيات هامة:</span> "الرب يخرج من مكانه..."، "قد صعد الفاتك أمامهم"، "يجلسون كل واحد تحت كرمته..."، "اجمع الظالعة..."، "<strong class="text-green-400">ماذا يطلبه منك الرب إلا أن تصنع الحق وتحب الرحمة وتسلك متواضعاً مع إلهك</strong>" (6: 8)، "لا تشمتي بي يا عدوتي..."، "<strong class="text-blue-400">تطرح في أعماق البحار جميع خطاياهم</strong>".</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- رابعاً: مقارنة شاملة للأنبياء -->
+        <section id="comprehensive-comparison" class="container mx-auto px-4 pb-12">
+            <h2 class="text-3xl font-bold text-center text-blue-600 dark:text-blue-400 my-12">
+                📊 رابعًا: مقارنة شاملة للأنبياء (النسخة التفصيلية)
+            </h2>
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
+                    <thead class="bg-gray-50 dark:bg-gray-700">
+                        <tr>
+                            <th scope="col" class="px-3 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">النبي</th>
+                            <th scope="col" class="px-3 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">اللقب / المفتاح</th>
+                            <th scope="col" class="px-3 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">معنى الاسم</th>
+                            <th scope="col" class="px-3 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">الرسالة الأساسية / الغاية</th>
+                            <th scope="col" class="px-3 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">أهم الآيات والنبوات</th>
+                            <th scope="col" class="px-3 py-3 text-right text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">ملاحظات إضافية / الفترة</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200 dark:divide-gray-700 text-sm">
+                        <!-- === الأنبياء الكبار === -->
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-red-600 dark:text-red-400">إشعياء</td>
+                            <td class="px-3 py-4">أمير الأنبياء / الإنجيل الخامس</td>
+                            <td class="px-3 py-4">خلاص الرب</td>
+                            <td class="px-3 py-4">الخلاص بالمسيح، الدينونة، والرجاء.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"العذراء تحبل..." (7, 9)</li>
+                                    <li>سقوط إبليس (14)</li>
+                                    <li>الهروب لمصر (19)</li>
+                                    <li>صوت صارخ (40)</li>
+                                    <li>الصليب وآلام العبد (50, 53)</li>
+                                    <li>الكنيسة والروح القدس (55)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (ليهوذا). عاصر عاموس وهوشع وميخا. مات منشوراً. أولاده: شآريشوب، ومهير شلال. 100 اقتباس في العهد الجديد.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-blue-600 dark:text-blue-400">إرميا</td>
+                            <td class="px-3 py-4">النبي الباكي</td>
+                            <td class="px-3 py-4">الرب يؤسس</td>
+                            <td class="px-3 py-4">السبي البابلي الحتمي، والعهد الجديد.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"قبلما صورتك في البطن عرفتك" (1:5)</li>
+                                    <li>"أجعل عهداً جديداً... أكتبه على قلوبهم" (31:31)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (ليهوذا). صديقه باروخ.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-gray-700 dark:text-gray-300">مراثي إرميا</td>
+                            <td class="px-3 py-4">---</td>
+                            <td class="px-3 py-4">---</td>
+                            <td class="px-3 py-4">الحزن على دمار أورشليم.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"مراحم الرب أنها لا تزول..." (3:22)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">كتبها إرميا بعد سقوط أورشليم.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-purple-600 dark:text-purple-400">حزقيال</td>
+                            <td class="px-3 py-4">نبي الرؤى والمجد</td>
+                            <td class="px-3 py-4">الله يقوي</td>
+                            <td class="px-3 py-4">مجد الله يغادر ويعود، إحياء الأمة.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"أعطيكم قلباً جديداً... روحاً جديدة" (36:26)</li>
+                                    <li>رؤيا وادي العظام اليابسة (37)</li>
+                                    <li>رؤيا الهيكل الجديد (40-48)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">أثناء السبي (في بابل). كاهن ونبي.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-yellow-600 dark:text-yellow-400">دانيال</td>
+                            <td class="px-3 py-4">نبي الممالك / (د)</td>
+                            <td class="px-3 py-4">الله ديان</td>
+                            <td class="px-3 py-4">سيادة الله على الممالك ونهاية الأزمنة.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"الذين يعرفون إلههم يقوون" (11:32)</li>
+                                    <li>رؤى الممالك الأربع (2, 7)</li>
+                                    <li>"ابن الإنسان" الآتي (7:13)</li>
+                                    <li>نبوة السبعون أسبوعاً (9:24)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">أثناء السبي (في بابل). رجل دولة ونبي.</td>
+                        </tr>
+                        <!-- === الأنبياء الصغار === -->
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-red-600 dark:text-red-400">هوشع</td>
+                            <td class="px-3 py-4">نبي الحب الإلهي / (هـ)</td>
+                            <td class="px-3 py-4">الخلاص</td>
+                            <td class="px-3 py-4">قضية الحب الإلهي رغم الخيانة (قصة جومر).</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"هلك شعبي لعدم المعرفة"</li>
+                                    <li>"أين غلبتك يا هاوية؟"</li>
+                                    <li>"من مصر دعوت ابني" (11:1)</li>
+                                    <li>"أريد رحمة لا ذبيحة"</li>
+                                    <li>"يحيينا بعد يومين..."</li>
+                                    <li>"أخطبك لنفسي إلى الأبد"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (لإسرائيل). أولاده: يزرعيل، لورحمة، لوعمي.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-orange-600 dark:text-orange-400">يوئيل</td>
+                            <td class="px-3 py-4">نبي العنصرة / يوم الرب</td>
+                            <td class="px-3 py-4">يهوه هو الله</td>
+                            <td class="px-3 py-4">يوم الرب، التوبة، سكب الروح القدس.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"مزقوا قلوبكم لا ثيابكم"</li>
+                                    <li>"أعوض لكم عن السنين التي أكلها الجراد"</li>
+                                    <li>"أسكب روحي على كل بشر..." (2:28)</li>
+                                    <li>"...وادي يهوشافاط" (يهوه يقضي)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (ليهوذا). وصف مراحل الجراد (فكرة، شهوة، عادة، إعلان). لم يؤرخ (لكل الأزمنة).</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-gray-700 dark:text-gray-300">عاموس</td>
+                            <td class="px-3 py-4">نبي العدالة / (ع)</td>
+                            <td class="px-3 py-4">حامل الثقل</td>
+                            <td class="px-3 py-4">دينونة الظلم الاجتماعي.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"ليجرِ الحق كالمياه..." (5:24)</li>
+                                    <li>"باعوا البار بالفضة... لأجل نعلين"</li>
+                                    <li>"أغيم الشمس في الظهر"</li>
+                                    <li>"كيف يقوم يعقوب وهو صغير"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (لإسرائيل). راعي من تقوع. عاصر عزيا ويربعام الثاني. واجهه الكاهن أمصيا.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-red-800 dark:text-red-500">عوبديا</td>
+                            <td class="px-3 py-4">نبي أدوم / (ع)</td>
+                            <td class="px-3 py-4">عبد الرب</td>
+                            <td class="px-3 py-4">دينونة أدوم لكبريائهم وشماتتهم.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"كما فعلت يفعل بك..." (1:15)</li>
+                                    <li>"تكبر قلبك قد خدعك"</li>
+                                    <li>"إن كنت ترتفع كالنسر... أحدرك"</li>
+                                    <li>"يجب ألا تنظر إلى يوم أخيك"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">وقت السبي (ضد أدوم). أصغر سفر (إصحاح واحد). أدوم (عيسو) رمز للجسد.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-blue-800 dark:text-blue-500">يونان</td>
+                            <td class="px-3 py-4">نبي الأمم / الهارب</td>
+                            <td class="px-3 py-4">حمامة</td>
+                            <td class="px-3 py-4">رحمة الله الشاملة للأمم.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"قُمْ، اذْهَبْ إِلَى نِينَوَى..." (1:2)</li>
+                                    <li>صلاة من جوف الحوت (إص 2)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (لنينوى). رمز للمسيح (3 أيام). 4 إصحاحات (هروب، صلاة، توبة نينوى، غضب يونان).</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-indigo-700 dark:text-indigo-400">ميخا</td>
+                            <td class="px-3 py-4">نبي الفقراء / (م)</td>
+                            <td class="px-3 py-4">من مثل الله؟</td>
+                            <td class="px-3 py-4">العدل والرحمة. "من هو إله مثلك غافر الإثم..." (7:18).</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"أما أنت يا بيت لحم أفراتة..." (5:2)</li>
+                                    <li>"...مخارجه منذ أيام الأزل"</li>
+                                    <li>"اصنع الحق وأحب الرحمة واسلك متواضعاً" (6:8)</li>
+                                    <li>"لا تشمتي بي يا عدوتي..."</li>
+                                    <li>"تطرح في أعماق البحار جميع خطاياهم"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (للمملكتين). قروي من موريش جت ("ملآن قوة"). عاصر إشعياء.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-gray-600 dark:text-gray-400">ناحوم</td>
+                            <td class="px-3 py-4">نبي التعزية / (ح)</td>
+                            <td class="px-3 py-4">راحة / تعزية</td>
+                            <td class="px-3 py-4">عدالة الله في دينونة نينوى (بعد 100 سنة من توبتها).</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"الرب صالح حصناً في يوم الضيق" (1:7)</li>
+                                    <li>"الرب بطئ الغضب... لكنه لا يبرئ"</li>
+                                    <li>"هوذا على الجبال قدما مبشر..."</li>
+                                    <li>"أبواب الأنهار انفتحت"</li>
+                                    <li>"ويل لمدينة الدماء"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (ضد نينوى). سقطت 612 ق.م بطوفان كما تنبأ.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-teal-600 dark:text-teal-400">حبقوق</td>
+                            <td class="px-3 py-4">النبي الشاكي / الحوار / (ق)</td>
+                            <td class="px-3 py-4">عناق / المحتضن</td>
+                            <td class="px-3 py-4">"البار بإيمانه يحيا" (2:4)؛ الثقة وسط الظلم.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"حتى متى يارب تدعو ولا تسمع؟"</li>
+                                    <li>"على مرصدي أقف..."</li>
+                                    <li>"أبتهج بالرب وأفرح بإله خلاصي"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (ليهوذا). من سبط لاوي. (حبقوق يشتكي، يونان يتذمر).</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-cyan-600 dark:text-cyan-400">صفنيا</td>
+                            <td class="px-3 py-4">النبي الملكي</td>
+                            <td class="px-3 py-4">الله يستر</td>
+                            <td class="px-3 py-4">يوم الرب الرهيب، دعوة للتواضع.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"قريب يوم الرب العظيم قريب وسريع..."</li>
+                                    <li>"اطلبوا البر اطلبوا التواضع"</li>
+                                    <li>"أعاقب... اللابسين لباساً غريباً" (البر الذاتي)</li>
+                                    <li>"أعاقب... القائلين إن الرب لا يحسن ولا يسئ"</li>
+                                    <li>"ليعبدوه بكتف واحدة"</li>
+                                    <li>"ترنمي يا ابنة صهيون..."</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">قبل السبي (ليهوذا). من نسل الملك حزقيا. آخر نبوة عن نينوى (قبل خرابها بـ 10 سنين).</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-gray-500 dark:text-gray-400">باروخ</td>
+                            <td class="px-3 py-4">النبي الصديق</td>
+                            <td class="px-3 py-4">مبارك</td>
+                            <td class="px-3 py-4">الحكمة، نبوة عن التجسد.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"ترائى على الأرض وتردد بين البشر"</li>
+                                    <li>"أنك قد تركت ينبوع الحكمة"</li>
+                                    <li>"عهداً أبدياً أكون لهم إلهاً..."</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">أثناء السبي. كاتب إرميا. صلى لنبوخذ نصر.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-green-600 dark:text-green-400">حجي</td>
+                            <td class="px-3 py-4">نبي البناء / "حزم" / (ي)</td>
+                            <td class="px-3 py-4">عيدي</td>
+                            <td class="px-3 py-4">إعطاء الأولوية لبناء الهيكل.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"اجعلوا قلبكم على طرقكم"</li>
+                                    <li>"...كيس مثقوب"</li>
+                                    <li>"لي الفضة ولي الذهب"</li>
+                                    <li>"مجد هذا البيت الأخير أعظم من الأول"</li>
+                                    <li>"أجعلك كخاتم لأني قد اخترتك"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">بعد السبي. إصحاحان (4 نبوات: كسل، يأس، نجس، زلزلة).</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-purple-700 dark:text-purple-400">زكريا</td>
+                            <td class="px-3 py-4">نبي الرؤى والرجاء / "حزم" / (ز)</td>
+                            <td class="px-3 py-4">الرب يذكر</td>
+                            <td class="px-3 py-4">التشجيع بالروح، نبوات مسيانية غنية.</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"لا بالقدرة ولا بالقوة بل بروحي"</li>
+                                    <li>"من ازدري بيوم الأمور الصغيرة؟"</li>
+                                    <li>"ملكك يأتي راكباً..."</li>
+                                    <li>"ثلاثين من الفضة... ألقها إلى الفخاري"</li>
+                                    <li>"ما هذه الجروح في يدك؟"</li>
+                                    <li>"ينظرون إليّ الذي طعنوه"</li>
+                                    <li>"بدم عهدك أطلقت أسراك من الجب"</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">بعد السبي. كاهن. 14 إصحاح (9 رؤى). الثاني في نبوات المسيح بعد إشعياء.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-3 py-4 font-bold text-yellow-700 dark:text-yellow-500">ملاخي</td>
+                            <td class="px-3 py-4">نبي الحوار / "حزم" / (ملا)</td>
+                            <td class="px-3 py-4">ملاكي / رسولي</td>
+                            <td class="px-3 py-4">مواجهة الفتور الروحي، "شمس البر".</td>
+                            <td class="px-3 py-4">
+                                <ul class="list-disc list-inside space-y-1">
+                                    <li>"أحببتكم قال الرب"</li>
+                                    <li>"إن كنت أنا أباً فأين كرامتي؟"</li>
+                                    <li>"هاتوا جميع العشور وجربوني"</li>
+                                    <li>"هأنذا أرسل ملاكي..." (المعمدان)</li>
+                                    <li>"تشرق شمس البر..." (المسيح)</li>
+                                    <li>"يأتي اليوم المتقد كالتنور..." (المجيء 2)</li>
+                                </ul>
+                            </td>
+                            <td class="px-3 py-4">بعد السبي. آخر أنبياء العهد القديم. 4 إصحاحات (13 سؤال).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ملحق التسلسل الزمني -->
+        <section id="timeline" class="container mx-auto px-4 pb-12">
+            <h2 class="text-3xl font-bold text-center text-blue-600 dark:text-blue-400 my-12">
+                📜 خامسًا: ملحق التسلسل الزمني (حسب الخريطة)
+            </h2>
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6 overflow-x-auto">
+                <h4 class="text-xl font-bold mb-4">ترتيب الأنبياء تاريخيًا:</h4>
+                
+                <div class="relative border-r-4 border-blue-300 dark:border-blue-700 p-4 space-y-8">
+                    
+                    <!-- فترة ما قبل انقسام المملكة -->
+                    <div class="relative">
+                        <div class="absolute w-4 h-4 bg-blue-500 rounded-full -right-[10px] top-1 border-2 border-white dark:border-gray-800"></div>
+                        <h5 class="font-bold text-lg text-gray-800 dark:text-gray-200">فترة ما قبل انقسام المملكة</h5>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">(الخليقة، الآباء، الخروج، القضاة، الملوك: شاول، داود، سليمان)</p>
+                    </div>
+
+                    <!-- فترة انقسام المملكة -->
+                    <div class="relative">
+                        <div class="absolute w-4 h-4 bg-blue-500 rounded-full -right-[10px] top-1 border-2 border-white dark:border-gray-800"></div>
+                        <h5 class="font-bold text-lg text-gray-800 dark:text-gray-200">فترة انقسام المملكة (حوالي 930 ق.م)</h5>
+                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">(مملكة شمالية وجنوبية)</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <!-- أنبياء المملكة الشمالية -->
+                            <div class="bg-gray-50 dark:bg-gray-700 p-3 rounded-lg border border-gray-200 dark:border-gray-600">
+                                <h6 class="font-bold text-blue-500">للمملكة الشمالية (إسرائيل):</h6>
+                                <p class="text-sm">يونان، عاموس، هوشع.</p>
+                                <p class="text-xs text-red-500 mt-1">(انتهت بالسبي الآشوري ~ 722 ق.م)</p>
+                            </div>
+                            <!-- أنبياء المملكة الجنوبية -->
+                            <div class="bg-gray-50 dark:bg-gray-700 p-3 rounded-lg border border-gray-200 dark:border-gray-600">
+                                <h6 class="font-bold text-yellow-600">للمملكة الجنوبية (يهوذا):</h6>
+                                <p class="text-sm">يوئيل، ميخا، إشعياء، ناحوم، حبقوق، صفنيا، إرميا.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-gray-50 dark:bg-gray-700 p-3 rounded-lg border border-gray-200 dark:border-gray-600 mt-4">
+                            <h6 class="font-bold text-red-700 dark:text-red-400">لأمم أخرى (في هذه الفترة):</h6>
+                            <p class="text-sm">يونان (لنينوى)، ناحوم (ضد نينوى)، عوبديا (ضد أدوم).</p>
+                        </div>
+                    </div>
+
+                    <!-- فترة السبي -->
+                    <div class="relative">
+                        <div class="absolute w-4 h-4 bg-blue-500 rounded-full -right-[10px] top-1 border-2 border-white dark:border-gray-800"></div>
+                        <h5 class="font-bold text-lg text-gray-800 dark:text-gray-200">فترة السبي البابلي (حوالي 605 - 539 ق.م)</h5>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">(سقوط أورشليم 587 ق.م)</p>
+                        <div class="bg-gray-50 dark:bg-gray-700 p-3 rounded-lg border border-gray-200 dark:border-gray-600">
+                            <h6 class="font-bold">الأنبياء أثناء السبي:</h6>
+                            <p class="text-sm">دانيال، حزقيال، باروخ.</p>
+                        </div>
+                    </div>
+
+                    <!-- فترة العودة من السبي -->
+                    <div class="relative">
+                        <div class="absolute w-4 h-4 bg-blue-500 rounded-full -right-[10px] top-1 border-2 border-white dark:border-gray-800"></div>
+                        <h5 class="font-bold text-lg text-gray-800 dark:text-gray-200">فترة العودة من السبي (بعد 539 ق.م)</h5>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">(تحت حكم كورش الفارسي)</p>
+                        <div class="bg-gray-50 dark:bg-gray-700 p-3 rounded-lg border border-gray-200 dark:border-gray-600">
+                            <h6 class="font-bold text-green-600">أنبياء ما بعد السبي (أنبياء الرجاء):</h6>
+                            <p class="text-sm">حجي، زكريا، ملاخي.</p>
+                            <p class="text-xs text-gray-500 mt-1">(القادة: زربابل، عزرا، نحميا)</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-4 text-xs text-gray-500 dark:text-gray-400">
+        تم إنشاء هذا الملخص للمساعدة في المذاكرة.
+    </footer>
+
+</body>
+</html>
+
